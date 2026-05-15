@@ -1,0 +1,9 @@
+---
+id: state_WebhooTrigger
+name: Вебхук
+position:
+  x: 392
+  y: 491
+next-step: state_SendNews
+parameters:
+  url: https://agentplatform.just-ai.com/api/text-campaign-service/scenario-triggers/d5185bac-e432-493d-92eb-467d42312b6f/invoke
